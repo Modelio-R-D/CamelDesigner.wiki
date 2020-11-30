@@ -8,7 +8,17 @@ link:Installation[Installation]
 
 link:Commands[Commands]
 
-link:Examples[Examples]
 
+[[commands]]
+Camel Designer Commands
+~~~~~~~~~~~~~~
 
+* link:Element Creation[element]
+* link:Diagram Creation[diagram]
+* link:Import/export[Import Export]
 
+[[sysml-library]]
+SysML library
+~~~~~~~~~~~~~
+
+* link:Sysml-architect_library[SysML model library]
