@@ -4,21 +4,24 @@ Welcome to Camel Designer wiki!
 
 This module is made to model Camel language inside Modelio.
 
-link:Installation[Installation]
-
-link:Commands[Commands]
-
+[[installation]]
+Camel Designer Installation
+* link:Installation[Installation]
 
 [[commands]]
 Camel Designer Commands
-~~~~~~~~~~~~~~
 
 * link:Element Creation[element]
 * link:Diagram Creation[diagram]
 * link:Import/export[Import Export]
 
-[[sysml-library]]
-SysML library
-~~~~~~~~~~~~~
+[[views]]
+Camel Designer Views
 
-* link:Sysml-architect_library[SysML model library]
+* link:Diagram palette[palette]
+* link:Property page[property page]
+
+[[camel-library]]
+Camel library
+
+* link:MetaDataSchema[Camel Meta Data Schema]
