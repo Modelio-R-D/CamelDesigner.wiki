@@ -2,7 +2,7 @@
 Add the module to the catalog
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Download the _.jmdac_ module file available in the releases.
+* Download the _.jmdac_ module file available in the release.
 * Open the _Configuration > Modules catalog…_ menu.
 * Click _Add a module to the catalog…_ and add the file downloaded before.
 
