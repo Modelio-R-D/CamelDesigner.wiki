@@ -12,17 +12,23 @@ Camel Designer Installation
 [[commands]]
 Camel Designer Commands
 
-* link:Element Creation[element]
-* link:Diagram Creation[diagram]
+* link:Element_Creation[Element Creation]
+* link:Diagram_Creation[Diagram Creation]
 * link:Import/export[Import Export]
 
 [[views]]
 Camel Designer Views
 
-* link:Diagram palette[palette]
-* link:Property page[property page]
+* link:Diagram_Palette[Diagram palette]
+* link:Property_page[Camel Property page]
 
 [[camel-library]]
 Camel library
 
 * link:MetaDataSchema[Camel Meta Data Schema]
+
+
+[[camel-examples]]
+Camel examples
+
+* link:Examples[Camel examples]
