@@ -12,7 +12,6 @@ This module is made to model Camel language inside Modelio.
 * link:Commands#Import-XMI[XMI import]
 * link:Commands#Import-DSL[DSL import]
 * link:Examples[examples]
-* link:Examples#FCR New[FCR New]
 
 
 
