@@ -1,0 +1,18 @@
+link:https://www.modelio.org[image:README/logo-modelio-v4.png[Modelio]]
+
+Welcome to Camel Designer wiki!
+
+This module is made to model Camel language inside Modelio.
+
+* link:Installation[Installation]
+* link:General[General purpose of the module]
+* link:Commands[Commands]
+* link:Commands#Export-XMI[XMI export]
+* link:Commands#Export-DSL[DSL export]
+* link:Commands#Import-XMI[XMI import]
+* link:Commands#Import-DSL[DSL import]
+* link:Examples[examples]
+* link:Examples#FCR New[FCR New]
+
+
+
