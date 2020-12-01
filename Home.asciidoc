@@ -1,4 +1,4 @@
-link:https://www.modelio.org[image:README/logo-modelio-v4.png[Modelio]]
+link:https://www.modelio.org[image:images/logo-modelio-v4.png[]]
 
 Welcome to Camel Designer wiki!
 
