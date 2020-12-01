@@ -1,7 +1,7 @@
 [[add-the-module-to-the-catalog]]
 Add the module to the catalog
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
+image:images/logo-modelio-v4.png[]
 * Download the _.jmdac_ module file available in the link:https://github.com/Modelio-R-D/CamelDesigner/releases[releases].
 * Open the _Configuration > Modules catalog…_ menu.
 
