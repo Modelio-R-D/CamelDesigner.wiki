@@ -27,7 +27,6 @@ This module is made to model Camel language inside Modelio.
 
 * link:MetaDataSchema[Camel Meta Data Schema]
 
-
 [[camel-examples]]
 *Camel examples*
 
