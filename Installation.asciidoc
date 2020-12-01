@@ -11,7 +11,7 @@ Add the module to the catalog
 
 [image:images/addCatalogue.png]
 
-The Variability Designer module can now be deployed in any Modelio project.
+The Camel Designer module can now be deployed in any Modelio project.
 
 
 
