@@ -21,11 +21,11 @@ This module is made to model Camel language inside Modelio.
 * link:Property_page[Camel Property page]
 
 [[camel-library]]
-*Camel library*
+*Camel Library*
 
 * link:MetaDataSchema[Camel Meta Data Schema]
 
 [[camel-examples]]
-*Camel examples*
+*Camel Examples*
 
 * link:Examples[Camel examples]
