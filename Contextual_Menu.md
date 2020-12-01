@@ -1,4 +1,4 @@
-[[add-the-module-to-the-catalog]]
+[[Contextual_Menu]]
 Camel Designer Contextual Menu
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
