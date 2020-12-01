@@ -1,4 +1,3 @@
-[[Camel_Designer_Contextual_Menu]]
 **Camel Designer Contextual Menu**
 
 
