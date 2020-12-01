@@ -10,7 +10,7 @@ This module is made to model Camel language inside Modelio.
 * link:Installation[Installation]
 
 [[commands]]
-*Camel Designer Commands*
+*Camel Designer Contextual Menu*
 
 * link:Element_Creation[Element Creation]
 * link:Diagram_Creation[Diagram Creation]
