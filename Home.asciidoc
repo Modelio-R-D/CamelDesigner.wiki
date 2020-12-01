@@ -28,4 +28,4 @@ This module is made to model Camel language inside Modelio.
 [[camel-examples]]
 *Camel Examples*
 
-* link:Examples[Camel examples]
+* link:Examples[Camel Examples]
