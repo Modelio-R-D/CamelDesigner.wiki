@@ -12,9 +12,7 @@ This module is made to model Camel language inside Modelio.
 [[commands]]
 *Camel Designer Contextual Menu*
 
-* link:Element_Creation[Element Creation]
-* link:Diagram_Creation[Diagram Creation]
-* link:Import/export[Import Export]
+* link:Contextual_Menu[Camel Contextual Menu]
 
 [[views]]
 *Camel Designer Views*
