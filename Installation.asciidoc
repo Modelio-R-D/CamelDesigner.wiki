@@ -9,7 +9,7 @@ image:images/addCatalogue.png[]
 
 * Click _Add a module to the catalog…_ and add the file downloaded before.
 
-image:images/addCatalogue.png[]
+image:images/addedCatalogue.png[]
 
 The Camel Designer module can now be deployed in any Modelio project.
 
