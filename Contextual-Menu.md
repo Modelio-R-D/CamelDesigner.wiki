@@ -1,5 +1,4 @@
 When right clicking at an element, its contextual menu appears.
-![](images/contextualMenu.png)
 
 image:images/contextualMenu.png[]
 
