@@ -1,5 +1,5 @@
 [[Camel_Designer_Contextual_Menu]]
-Camel Designer Contextual Menu
+**Camel Designer Contextual Menu**
 
 
 When right clicking at an element, its contextuel menu appears.
