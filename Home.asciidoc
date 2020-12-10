@@ -17,8 +17,8 @@ This module is made to model Camel language inside Modelio.
 [[views]]
 *Camel Designer Views*
 
-* link:Diagram_Palette[Diagram palette]
-* link:Property_page[Camel Property page]
+* link:Diagram-Palette[Diagram palette]
+* link:Property-page[Camel Property page]
 
 [[camel-library]]
 *Camel Library*
