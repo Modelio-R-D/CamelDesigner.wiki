@@ -12,7 +12,7 @@ This module is made to model Camel language inside Modelio.
 [[commands]]
 *Camel Designer Contextual Menu*
 
-* link:Contextual_Menu[Contextual-Menu]
+* link:Contextual-Menu[Contextual Menu]
 
 [[views]]
 *Camel Designer Views*
