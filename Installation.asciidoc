@@ -28,5 +28,5 @@ image:images/selectCamel.png[]
 
 * Camel Designer is added to your project!
 
-image:images/deployModule.png[]
+image:images/deployedModule.png[]
 
