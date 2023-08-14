@@ -29,3 +29,6 @@ This module is made to model Camel language inside Modelio.
 *Camel Examples*
 
 * link:Examples[Camel Examples]
+
+[[Camel Designer Tutorial]]
+https://www.youtube.com/playlist?list=PL-Ol8oPLRuYC1o9GBuhAGzNc_LMAB9Kh-[Tuorial on Youtube]
