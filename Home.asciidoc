@@ -32,4 +32,4 @@ This module is made to model Camel language inside Modelio.
 
 *Camel Designer Tutorial*
 
-https://www.youtube.com/playlist?list=PL-Ol8oPLRuYC1o9GBuhAGzNc_LMAB9Kh-[Tutorial on Youtube]
+* https://www.youtube.com/playlist?list=PL-Ol8oPLRuYC1o9GBuhAGzNc_LMAB9Kh-[Tutorial on Youtube]
